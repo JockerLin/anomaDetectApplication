@@ -1,0 +1,12 @@
+*.user
+.idea
+__pycache__
+dataset_root
+datasets
+pre_trained
+results
+validation_results
+model.safetensors
+*.bmp
+*.png
+*.jpg
