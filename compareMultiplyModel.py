@@ -372,7 +372,7 @@ def train_all_models():
             data_cfg = OmegaConf.create({
                 "class_path": "anomalib.data.Folder",
                 "init_args": {
-                    "name": "DianFeng",
+                    "name": "DF",
                     "root": str(root_dir),
                     "normal_dir": "Train",
                     "abnormal_dir": "Test/NG",
